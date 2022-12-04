@@ -6,6 +6,11 @@ docker run -p 8080:8080 -e KEYCLOAK_ADMIN=admin -e KEYCLOAK_ADMIN_PASSWORD=admin
 
 https://stackoverflow.com/questions/42524153/keycloak-not-returning-access-token-if-update-password-action-selected
 
+***
+CMD
+
+`To make a POST request with Curl, you can run the Curl command-line tool with the -d or --data command-line option and pass the data as the second argument.`
+
 curl --data "grant_type=password&client_id=test-client&username=test@test.com&password=test&client_secret=Tgx4lvbyhho7oNFmiIupDRVA8ioQY7PW" localhost:8080/realms/Test/protocol/openid-connect/token
 
 ***
